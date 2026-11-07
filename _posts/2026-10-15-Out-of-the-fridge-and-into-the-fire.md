@@ -8,6 +8,21 @@ I was talking to my partner the other day about something I had seen making the 
 
 The actual reporting was less about smart fridges in the home and more about those in French supermarkets, so slightly different kettle of fish. Fridges and freezers across several hundred supermarkets were instructed by the attackers to heat up overnight - **some up to 50°C!!** As you can imagine, this resulted in spoiled stock, and even fires in some locations.
 
+---
+## *Update 04/11/26*
+
+*It looks like this campaign has progressed significantly over the past couple of weeks. [BBC have reported](https://www.bbc.co.uk/news/articles/cwy8lm1m59mvo) that supermarkets in 10 countries have been hit across Europe, while the UK's NCSC has also said that they are aware that "vulnerable technology has been exploited" in a couple of incidents in the UK. It seems like no one learned anything from the France incidents and continued to leave unpatched system managers exposed on the internet.* Le sigh.
+
+*More worryingly, however, is the attackers have now been observed [targeting blood banks](https://www.cyberattaque.org/cyberattaque-contre-lefs-des-hackers-sattaquent-aux-reserves-de-plasma-sanguin/) and equipment used to preserve blood products by the French Blood Establishment (EFS), endangering frozen plasma used in transfusions for patients and the like. Rather uncool of them (**literally!**). EFS and the Ministry of Health said that rapid intervention prevented any significant disruption, but the motivation of the threat actor is clearly developing so next time may not be so lucky. If this scope also expands to across the rest of Europe, there may be a larger issue on hand for the European healthcare sectors.*
+
+*Attribution still remains unclear. A couple of pro-Russian groups claimed the attacks and subsequently deleted their claims. Of course Russia has denied any involvement. Some reporting suggests Iranian groups are involved, as they have a history of this sort of thing. It's up in the air still, but ultimately the* **who** *isn't nearly as important as the* **how**. *The same vulnerable and unsecured exposed devices were exploited in the same way as a few weeks ago.*
+
+*Now patching can be hard at times, it's true. Replacing devices with minimal downtime can be even harder. But basic security hygeine while patching and replacement is being planned does not go amiss. Take the devices off the publicly accessible internet, and use a VPN or whatever for limited, specified remote access.*
+
+*The [Shodan stats](https://trends.shodan.io/search?query=http.favicon.hash:-853297641&language=en#overview) show that there were 3,838 Danfoss devices exposed to the internet at the end of October, so still not a small number, but* smaller, *at least.*
+
+---
+
 ## How did this happen?
 
 As it turns out, fairly simply.
