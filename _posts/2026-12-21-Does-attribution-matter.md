@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Does attribution matter"
-categories: analysis
+categories: research
 ---
 
 One thing that I come across time and time again in my work and research is attribution - that is, *who* is doing the bad thing that is being done. A recent example being the fridges incident in my previous post - there were lots of outlets hypothesising it was Russia or Iran or *insert actor X here*. But, more often than not, I read these reports and think "OK, great, it's those guys... now what?" Does that attribution really mean anything outside of media clickbait, finger-pointing, and name-blaming? Is there any material significance to it? Do I really care? (*Hint: the answer is usually no*).
