@@ -14,6 +14,7 @@ Google/Mandiant put out [a pretty good blog post](https://cloud.google.com/blog/
 * **Strategic attribution** - actual identity of the threat actor(s) (name/country etc.)
 
 They also provided a handy diagram for a more visual explanation:
+
 ![Attribution tier pyramid](/assets/images/google-attribution-pyramid.png)
 Source: https://cloud.google.com/blog/topics/threat-intelligence/trade-offs-attribution
 
